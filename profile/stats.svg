@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Matt Gordon&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 312, Total Commits  (last year) : 1254, Total PRs: 19, Total Issues: 162, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 312, Total Commits  (last year) : 1288, Total PRs: 19, Total Issues: 162, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 72.46197400045733;
+        stroke-dashoffset: 72.34551386934884;
       }
     }
   
